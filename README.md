@@ -14,54 +14,70 @@
 
 
 
-### ⭐ Compétences Techniques 
+### ⭐ Compétences Techniques
 
 <table> <tr> <td valign="middle" align="center" width="130" nowrap><b>🎨&nbsp;Frontend</b></td> <td> <table><tr> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=html&theme=dark" height="40" alt="HTML5"><br><sub><b>HTML5</b></sub></td> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=css&theme=dark" height="40" alt="CSS3"><br><sub><b>CSS3</b></sub></td></tr></table> </td> </tr> <tr> <td valign="middle" align="center" width="130" nowrap><b>⚙️&nbsp;Backend</b></td> <td> <table><tr> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=php&theme=dark" height="40" alt="PHP"><br><sub><b>PHP</b></sub></td> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=laravel&theme=dark" height="40" alt="Laravel"><br><sub><b>Laravel</b></sub></td> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=flask&theme=dark" height="40" alt="Flask"><br><sub><b>Flask</b></sub></td> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=java&theme=dark" height="40" alt="Java"><br><sub><b>Java</b></sub></td> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=py&theme=dark" height="40" alt="Python"><br><sub><b>Python</b></sub></td> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=bash&theme=dark" height="40" alt="Bash"><br><sub><b>Bash</b></sub></td> </tr></table> </td> </tr> <tr> <td valign="middle" align="center" width="130" nowrap><b>🗄️&nbsp;Données</b></td> <td> <table><tr> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="40" alt="PostgreSQL"><br><sub><b>PostgreSQL</b></sub></td> <td align="center" width="90"><img src="./assets/sql.svg" height="40" alt="SQL"><br><sub><b>SQL</b></sub></td> </tr></table> </td> </tr> <tr> <td valign="middle" align="center" width="130" nowrap><b>💻&nbsp;IDE</b></td> <td> <table><tr> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="40" alt="VS Code"><br><sub><b>VS Code</b></sub></td> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=idea&theme=dark" height="40" alt="IntelliJ IDEA"><br><sub><b>IntelliJ IDEA</b></sub></td> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=phpstorm&theme=dark" height="40" alt="PhpStorm"><br><sub><b>PhpStorm</b></sub></td> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=eclipse&theme=dark" height="40" alt="Eclipse"><br><sub><b>Eclipse</b></sub></td> </tr></table> </td> </tr> <tr> <td valign="middle" align="center" width="130" nowrap><b>🛠️&nbsp;Outils</b></td> <td> <table><tr> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="40" alt="Git"><br><sub><b>Git</b></sub></td> <td align="center" width="90"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="40" alt="Linux"><br><sub><b>Linux</b></sub></td> </tr></table> </td> </tr> </table>
 
+### 🚀 Projets
 
+<!--
+  Pour mettre une vraie capture d'écran à la place d'une couverture :
+  1. Recadre ta capture au format 16:9 (ex. 1600x900 px) pour garder la grille alignée.
+  2. Range-la dans assets/projets/ (ex. assets/projets/pacman.png).
+  3. Dans la carte du projet, remplace .svg par .png dans src="...".
+-->
 
-### 🚀 Projets mis en avant
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/thibautvermersch/animeList" target="_blank"><img src="./assets/projets/animelist.svg" width="100%" alt="Aperçu du projet animeList"></a>
+<b>animeList</b><br>
+<sub><code>APPLICATION WEB</code></sub><br>
+<sub>Application web de suivi et de gestion d'animes</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/thibautvermersch/Application-Gestion-de-Cabinet-medical" target="_blank"><img src="./assets/projets/cabinet-medical.svg" width="100%" alt="Aperçu du projet Cabinet médical"></a>
+<b>Cabinet médical</b><br>
+<sub><code>GESTION · JAVA</code></sub><br>
+<sub>Application de gestion d'un cabinet médical</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/thibautvermersch/Fractalens" target="_blank"><img src="./assets/projets/fractalens.svg" width="100%" alt="Aperçu du projet Fractalens"></a>
+<b>Fractalens</b><br>
+<sub><code>GÉNÉRATEUR · JAVA</code></sub><br>
+<sub>Générateur de fractales</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/thibautvermersch/Generateur-de-mots-de-passe" target="_blank"><img src="./assets/projets/generateur-mdp.svg" width="100%" alt="Aperçu du projet Générateur de mots de passe"></a>
+<b>Générateur de mots de passe</b><br>
+<sub><code>SÉCURITÉ · JAVA</code></sub><br>
+<sub>Génération de mots de passe sécurisés</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/thibautvermersch/PacMan" target="_blank"><img src="./assets/projets/pacman.svg" width="100%" alt="Aperçu du projet PacMan"></a>
+<b>PacMan</b><br>
+<sub><code>JEU · JAVAFX</code></sub><br>
+<sub>Jeu Pac-Man avec interface graphique JavaFX</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/thibautvermersch/Portfolio" target="_blank"><img src="./assets/projets/portfolio.svg" width="100%" alt="Aperçu du projet Portfolio"></a>
+<b>Portfolio</b><br>
+<sub><code>SITE WEB · HTML/CSS/JS</code></sub><br>
+<sub>Portfolio sur le thème de la musique</sub>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <a href="https://github.com/ThibautVermersch/animeList" target="_blank">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThibautVermersch&repo=animeList&theme=tokyonight&bg_color=080711&border_color=16287e&title_color=f8f9fa&text_color=94a3b8&cache_seconds=1800" alt="animeList" />
-  </a>
-  <a href="https://github.com/ThibautVermersch/Fractalens" target="_blank">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThibautVermersch&repo=Fractalens&theme=tokyonight&bg_color=080711&border_color=16287e&title_color=f8f9fa&text_color=94a3b8&cache_seconds=1800" alt="FractaLens" />
-  </a>
-  <br/>
-  <a href="https://github.com/ThibautVermersch/PacMan" target="_blank">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThibautVermersch&repo=PacMan&theme=tokyonight&bg_color=080711&border_color=16287e&title_color=f8f9fa&text_color=94a3b8&cache_seconds=1800" alt="PacMan" />
-  </a>
-  <a href="https://github.com/ThibautVermersch/Application-Gestion-de-Cabinet-medical" target="_blank">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThibautVermersch&repo=Application-Gestion-de-Cabinet-medical&theme=tokyonight&bg_color=080711&border_color=16287e&title_color=f8f9fa&text_color=94a3b8&cache_seconds=1800" alt="Gestion de Cabinet médical" />
-  </a>
-  <br/>
-  <a href="https://github.com/ThibautVermersch/Generateur-de-mots-de-passe" target="_blank">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThibautVermersch&repo=Generateur-de-mots-de-passe&theme=tokyonight&bg_color=080711&border_color=16287e&title_color=f8f9fa&text_color=94a3b8&cache_seconds=1800" alt="Générateur de mots de passe" />
-  </a>
-  <a href="https://github.com/ThibautVermersch/Portfolio" target="_blank">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThibautVermersch&repo=Portfolio&theme=tokyonight&bg_color=080711&border_color=16287e&title_color=f8f9fa&text_color=94a3b8&cache_seconds=1800" alt="Portfolio" />
-  </a>
-</p>
+<!--
 
+---
+## Mes certifications
 
+<img href="">
 
-### 📊 Statistiques GitHub
-
-
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ThibautVermersch&show_icons=true&theme=tokyonight&bg_color=080711&border_color=4a1f80&title_color=f8f9fa&text_color=94a3b8&icon_color=4a1f80&count_private=true" alt="Statistiques de Thibaut" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThibautVermersch&theme=tokyonight&bg_color=080711&border_color=4a1f80&title_color=f8f9fa&text_color=94a3b8&hide=html,css" alt="Langages les plus utilisés" />
-
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThibautVermersch/ThibautVermersch/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThibautVermersch/ThibautVermersch/output/snake.svg">
-  <img alt="Serpent qui mange le graphe de contributions" src="https://raw.githubusercontent.com/ThibautVermersch/ThibautVermersch/output/snake.svg" width="100%">
-</picture>
-
-
+-->
 ### 📫 Me contacter
 
 <p align="center">
