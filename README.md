@@ -62,10 +62,10 @@
 <sub>Jeu Pac-Man avec interface graphique JavaFX</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/thibautvermersch/Portfolio" target="_blank"><img src="./assets/projets/portfolio.svg" width="100%" alt="Aperçu du projet Portfolio"></a>
+<a href="https://thibautvermersch.fr" target="_blank"><img src="./assets/projets/portfolio.svg" width="100%" alt="Aperçu du projet Portfolio"></a>
 <b>Portfolio</b><br>
 <sub><code>SITE WEB · HTML/CSS/JS</code></sub><br>
-<sub>Portfolio sur le thème de la musique</sub>
+<sub>Portfolio sur le thème des étoiles</sub>
 </td>
 </tr>
 </table>
@@ -81,7 +81,7 @@
 ### 📫 Me contacter
 
 <p align="center">
-  <a href="https://thibautvermersch.github.io/Portfolio/" target="_blank">
+  <a href="https://thibautvermersch.fr" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Portfolio-4A1F80?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/thibaut-vermersch/" target="_blank">
