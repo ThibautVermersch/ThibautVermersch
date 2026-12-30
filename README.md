@@ -71,15 +71,14 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.  com/ThibautVermersch/ThibautVermersch/output/snake.svg">
   <img alt="Serpent qui mange le graphe de contributions" src="https://raw.githubusercontent.com/ThibautVermersch/ThibautVermersch/output/snake.svg" width="100%">
 </picture>
-<!--
 
----
+### 🎓 Certifications
 
-## Mes certifications
-
-<img href="">
-
--->
+<p align="center">
+  <a href="https://academy.claude.com/verify/9cf1fcc5c069d88c7749f18c58b9c31c" target="_blank">
+    <img src="https://img.shields.io/badge/Claude_101-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Badge de complétion Claude 101 (Anthropic)" />
+  </a>
+</p>
 
 ### 📫 Me contacter
 
