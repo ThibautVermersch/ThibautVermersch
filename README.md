@@ -2,8 +2,6 @@
 
 ![Bannière](https://capsule-render.vercel.app/api?type=waving&color=0:4a1f80,50:080711,100:16287e&height=250&section=header&text=Thibaut%20Vermersch&fontSize=70&fontColor=f8f9fa&fontAlignY=38&animation=fadeIn)
 
-
-
 <a href="https://thibautvermersch.github.io/Portfolio/" target="_blank">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
@@ -11,8 +9,6 @@
     <img alt="Thibaut Vermersch - étudiant en BUT Informatique, recherche de stage" src="./assets/terminal-dark.svg" width="100%">
   </picture>
 </a>
-
-
 
 ### ⭐ Compétences Techniques
 
@@ -70,14 +66,21 @@
 </tr>
 </table>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent. com/ThibautVermersch/ThibautVermersch/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.  com/ThibautVermersch/ThibautVermersch/output/snake.svg">
+  <img alt="Serpent qui mange le graphe de contributions" src="https://raw.githubusercontent.com/ThibautVermersch/ThibautVermersch/output/snake.svg" width="100%">
+</picture>
 <!--
 
 ---
+
 ## Mes certifications
 
 <img href="">
 
 -->
+
 ### 📫 Me contacter
 
 <p align="center">
@@ -91,7 +94,6 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:4a1f80,50:080711,100:16287e&height=250&section=footer&)
 
